@@ -3,7 +3,7 @@ The two main libraries that the framework uses are SOIL and GLFW3. It's expected
 
 ### To get GLFW3:
 Use brew with:
-brew install glfw3
+`brew install glfw3`
 
 Or install manually:
 http://www.glfw.org
