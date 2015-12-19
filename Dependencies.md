@@ -11,5 +11,10 @@ http://www.glfw.org
 ### SOIL:
 It's included with the repo
 
+### Setting up xCode
+For using xCode, open the project. Press "CMD + ,", go to "Locations", "Advanced" and chose the "Build Location" to "Custom" with the setting of "Relative to Workspace"
+You can now build and use the data folder!
+
+
 After installing GLFW3 opening the xCode project and compiling should work! If not check you have GLFW3 installed and linked in the correct place.
 /usr/local/lib/
