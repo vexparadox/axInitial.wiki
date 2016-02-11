@@ -1,4 +1,4 @@
-Welcome to the GLFWSuperSecretProject wiki!
+Welcome to the closedFrameworks wiki!
 
 This is an attempt of creating a light weight framework for making games. It currently uses open source libraries called GLFW3 and SOIL. It's built to utilise OpenGL.
 
