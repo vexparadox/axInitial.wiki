@@ -11,3 +11,6 @@ Main.cpp is where you setup your window size, title and desired maximum framerat
 Use the that constructor template. Eg.
 
     Runner(720, 480, 30, "My Awesome Program", new Core);
+
+
+NB: framerate currently doesn't work, the program will run as fast as it can
