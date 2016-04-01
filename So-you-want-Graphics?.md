@@ -3,6 +3,11 @@ So now you want to draw something on your window!
 Note that if you don't have `using namespace Graphics;` you will have to prefix these methods with `Graphics::`.
 
 All methods that draw things must be called in the `draw()` portion of the game loop.
+
+1. [Colours](#colours)
+2. [Shapes](#shapes)
+3. [Images](#images)
+
 ***
 
 # Colours
